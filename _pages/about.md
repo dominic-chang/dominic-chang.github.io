@@ -17,5 +17,3 @@ Some topics and techniques I routinely use include strong field [gravitational l
 I studied black hole thermodynamics and quantum field theories in curved spacetime during my undergraduate. 
 I then briefly worked on collider physics, where I automated some of the pipeline used for metrology on the detectors that were to be installed in the [ATLAS](https://atlas.cern/) experiment during [CERN's long shutdown 3](https://lhc-commissioning.web.cern.ch/schedule/LHC-long-term.htm).
 
-I'm a polyglot programmer and have done projects in C/C++, OpenGL, WebGL, Javascript, MATLAB, LabVIEW, Typescript, Java, Python and most recently Julia. 
-I like to learn about random things and am attracted to engaging conversations. In my spare time, I sometimes work on coding projects and make bad music demos. You can checkout some of my interactive physics projects in [*Projects*]({% link _pages/projects.md%}).

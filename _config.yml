@@ -137,7 +137,7 @@ kramdown:
 
 # Collections
 collections:
-  projects:
+  PhysicsApps:
     output: true
     permalink: /:collection/:path/
   publications:
@@ -170,10 +170,9 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _projects
   - scope:
       path: ''
-      type: projects 
+      type: PhysicsApps 
     values:
       layout: single
       author_profile: true
