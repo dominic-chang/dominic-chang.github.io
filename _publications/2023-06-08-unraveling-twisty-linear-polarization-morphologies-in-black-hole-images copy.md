@@ -2,7 +2,7 @@
 title: "Unraveling Twisty Linear Polarization Morphologies in Black Hole Images"
 collection: publications
 permalink: /publication/10.3847/1538-4357/acc8cd
-excerpt: 'We investigate general relativistic magnetohydrodynamic simulations to determine the physical origin of the twisty patterns of linear polarization seen in spatially resolved black hole images...'
+excerpt: ""
 date: 2023-06-08
 venue: 'The Astrophysical Journal'
 paperurl: 'https://iopscience.iop.org/article/10.3847/1538-4357/acc8cd'

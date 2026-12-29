@@ -2,7 +2,7 @@
 title: "Spacetime measurements with the photon ring"
 collection: publications
 permalink: /publication/10.1103/PhysRevD_111_104074
-excerpt: 'Krang is a Julia (Bezanson et al., 2017) package that implements efficient algorithms for raytracing emission geometries in the Kerr black hole space time. It is GPU compatible and is specialized for studies of sub-image contributions from gravitationally lensed sources (Johnson et al., 2020)...'
+excerpt: ""
 date: 2025-05-27
 venue: 'Physical Review D'
 paperurl: 'https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.104074'

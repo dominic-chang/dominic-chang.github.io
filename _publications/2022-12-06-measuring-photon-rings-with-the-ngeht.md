@@ -2,7 +2,7 @@
 title: "Measuring Photon Rings with the ngEHT"
 collection: publications
 permalink: /publication/2075-4434/10/6/111
-excerpt: 'General relativity predicts that images of optically thin accretion flows around black holes should generically have a “photon ring”, composed of a series of increasingly sharp subrings that...'
+excerpt: ""
 date: 2022-12-06
 venue: 'Galaxies'
 paperurl: 'https://www.mdpi.com/2075-4434/10/6/111'

@@ -2,7 +2,7 @@
 title: "Jets and Rings in Images of Spinning Black Holes"
 collection: publications
 permalink: /publication/10.3847/1538-4357/acafe3
-excerpt: 'We develop a "dual-cone" model for millimeter wavelength emission near a spinning black hole. The model consists of optically thin, luminous cones of emission, centered on the spin axis, which are meant to represent jet walls...'
+excerpt: ""
 date: 2023-02-13
 venue: 'The Astrophysical Journal'
 paperurl: 'https://iopscience.iop.org/article/10.3847/1538-4357/acafe3'

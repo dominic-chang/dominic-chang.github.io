@@ -2,7 +2,7 @@
 title: "Bayesian Accretion Modeling: Axisymmetric Equatorial Emission in the Kerr Spacetime"
 collection: publications
 permalink: /publication/10.3847/1538-4357/ac9ab7
-excerpt: 'The Event Horizon Telescope (EHT) has produced images of two supermassive black holes, Messier 87<sup>*</sup> (M87<sup>*</sup>) and Sagittarius A<sup>*</sup> (SgrA<sup>*</sup>). The EHT collaboration...'
+excerpt: ""
 date: 2022-11-01
 venue: 'The Astrophysical Journal'
 paperurl: 'https://iopscience.iop.org/article/10.3847/1538-4357/ac9ab7'
